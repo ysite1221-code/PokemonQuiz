@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <link rel="stylesheet" href="css/style.css">
+    <title>Document</title>
+</head>
+
+<body>
+    <div class="app">
+        <div class="app-header">
+            <div class="app-title">ポケモン シルエットクイズ（日本語）</div>
+            <div class="status">
+                <span id="question-count">Q 0 / 10</span>
+                <span id="score">Score 0</span>
+            </div>
+        </div>
+
+        <div class="image-wrap">
+            <img id="pokemon-img" alt="ポケモンシルエット" />
+            <div id="loading" class="loading">読み込み中...</div>
+        </div>
+
+        <div class="controls">
+            <div class="recognized-text" id="recognized-text">
+                マイクボタンをおして、こたえてね！（例：ピカチュウ）
+            </div>
+
+            <input type="text" id="text-answer" class="text-answer" placeholder="キーボードで答える場合はこちら（カタカナで入力→Enter）" />
+
+            <div class="buttons">
+                <button id="mic-btn">🎙 はなしてこたえる</button>
+                <button id="next-btn" class="secondary small">つぎのもんだい</button>
+            </div>
+
+            <div id="result" class="result"></div>
+            <div id="final" class="final"></div>
+
+            <div class="notice">
+                ※ 出題範囲：No.1〜1025（PokeAPI）<br>
+                
+            </div>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
